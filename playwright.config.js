@@ -1,5 +1,5 @@
 const { defineConfig } = require("@playwright/test");
-// Берем настройки из Playwright Test. Этот файл подходит проекту после npm init -y.
+// Берем настройки из Playwright Test, установленного по package-lock.json.
 
 module.exports = defineConfig({
   testDir: "./tests",

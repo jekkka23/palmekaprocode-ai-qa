@@ -4,15 +4,19 @@
 
 ## Быстрый запуск
 
-Установите Node.js 22 или новее. Откройте терминал в папке с package.json.
+Установите Node.js 22 или новее и Git. Клонируйте проект один раз. Откройте в VS Code папку palmeka-ai-qa. Для следующих занятий используйте эту же копию.
 
 ```text
+git clone https://github.com/jekkka23/palmekaprocode-ai-qa.git palmeka-ai-qa
+cd palmeka-ai-qa
 npm ci
 npx playwright install chromium
 npm test
 ```
 
 В PowerShell при блокировке npm.ps1 и npx.ps1 используйте npm.cmd и npx.cmd. На Linux установите системные зависимости Chromium через npx playwright install --with-deps chromium.
+
+Файлы из блоков кода уже есть в репозитории. Открывайте их по путям из текущего урока. Для домашней работы изменяйте свою копию.
 
 Для ручного исследования приложения запустите npm start и откройте http://127.0.0.1:43863. Перед npm test или npm run test:pickup остановите ручной сервер через Ctrl+C. Раннер сам поднимет свой процесс на том же порту.
 
