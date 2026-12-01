@@ -1,0 +1,14 @@
+node_modules/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
+pickup-blueprint/
+pickup-*.log
+pickup-run.json
+pickup-baseline.json
+pickup-failure.json
+allure-results*/
+allure-report/
+.DS_Store

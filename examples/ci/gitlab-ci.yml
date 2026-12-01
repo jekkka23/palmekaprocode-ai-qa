@@ -1,0 +1,17 @@
+stages:
+  - qa
+
+pickup:
+  stage: qa
+  image: node:22-bookworm
+  script:
+    - npm ci
+    - npx playwright install --with-deps chromium
+    - node pickup-ci.mjs
+  artifacts:
+    when: always
+    expire_in: 7 days
+    paths:
+      - pickup-run.json
+      - playwright-report/
+      - test-results/

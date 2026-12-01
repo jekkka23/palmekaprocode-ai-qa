@@ -1,0 +1,54 @@
+# Проверки перед выпуском и итоговый проект
+
+[Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/ci-capstone)
+
+## Файлы
+
+- [pickup-gate.test.mjs](../pickup-gate.test.mjs)
+- [examples/ci/pickup-qa.yml](../examples/ci/pickup-qa.yml)
+- [pickup-ci.mjs](../pickup-ci.mjs)
+- [test-design.mjs](../test-design.mjs)
+- [llm-eval.mjs](../llm-eval.mjs)
+- [examples/ci/README.md](../examples/ci/README.md)
+
+## Команды из урока
+
+Из корня palmeka-ai-qa. Ручной сервер перед запуском раннера должен быть остановлен.
+
+Запустить тесты границы
+
+```text
+node --test pickup-gate.test.mjs
+```
+
+Собрать штатный отчет API и UI
+
+```text
+node pickup-ci.mjs
+```
+
+Проверить блокировку по заказу
+
+```text
+node pickup-ci.mjs pending
+```
+
+Откройте терминал в папке palmeka-ai-qa. Выполняйте команды сверху вниз.
+
+Проверить штатную границу
+
+```text
+node --test pickup-gate.test.mjs
+```
+
+Имитировать ошибку границы в bash или zsh
+
+```text
+PICKUP_LIMIT=73 node --test pickup-gate.test.mjs
+```
+
+Имитировать ошибку границы в PowerShell
+
+```text
+$env:PICKUP_LIMIT="73"; node --test pickup-gate.test.mjs; Remove-Item Env:PICKUP_LIMIT
+```

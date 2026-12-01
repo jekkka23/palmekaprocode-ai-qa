@@ -1,0 +1,11 @@
+{
+  "language_models": {
+    "ollama": {
+      "api_url": "http://127.0.0.1:11434",
+      "auto_discover": false,
+      "available_models": [
+        { "name": "llama3.2", "display_name": "Llama 3.2 (локально)", "max_tokens": 4096, "supports_tools": true }
+      ]
+    }
+  }
+}

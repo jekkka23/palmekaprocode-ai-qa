@@ -1,0 +1,21 @@
+pipeline {
+  agent { label 'node22-playwright' }
+  stages {
+    stage('Dependencies') {
+      steps {
+        sh 'npm ci'
+        sh 'npx playwright install chromium'
+      }
+    }
+    stage('Pickup QA') {
+      steps {
+        sh 'node pickup-ci.mjs'
+      }
+    }
+  }
+  post {
+    always {
+      archiveArtifacts artifacts: 'pickup-run.json,playwright-report/**,test-results/**', allowEmptyArchive: true
+    }
+  }
+}

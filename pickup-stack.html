@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Пункт выдачи PalmekaProCode</title>
+</head>
+<body>
+  <main>
+    <h1>Пункт выдачи</h1>
+    <button id="load-order" type="button">Проверить заказ P-17</button>
+    <p id="order-status" role="status">Заказ еще не загружен</p>
+    <!-- Кнопка запускает запрос. В абзаце рядом появится результат. -->
+  </main>
+  <script>
+    const button = document.getElementById("load-order");
+    const output = document.getElementById("order-status");
+    // id помогает найти конкретные элементы HTML и обратиться к ним из JavaScript.
+
+    button.addEventListener("click", async () => {
+      output.textContent = "Загрузка";
+      // Сразу показываем, что действие началось.
+
+      try {
+        const response = await fetch("/api/orders/P-17");
+        // fetch отправляет GET на тот же адрес сервера, с которого загружена страница.
+
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        // Ошибка HTTP должна перейти в ветку catch. Сам fetch может вернуть ответ 404.
+
+        const order = await response.json();
+        // Читаем JSON и получаем объект с полями id и status.
+
+        output.textContent = order.status;
+        // В интерфейсе отображаем статус, который пришел из API.
+      } catch {
+        output.textContent = "Не удалось загрузить заказ";
+        // При ошибке запроса или ответа сотрудник увидит сообщение вместо статуса.
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "palmekaprocode-ai-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный проект пункта выдачи для курса PalmekaProCode",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "npm run test:node && npm run test:browser && npm run test:pickup",
+    "test:node": "node --test engineering-first-run.test.mjs pickup-gate.test.mjs",
+    "test:browser": "playwright test tests/setup-smoke.spec.js tests/pickup-session.spec.js tests/pickup.spec.mjs",
+    "test:pickup": "node pickup-ci.mjs",
+    "test:pickup:negative": "node pickup-ci.mjs pending",
+    "test:allure": "playwright test tests/pickup-order.spec.js --config playwright.allure.config.cjs",
+    "start": "node pickup-stack-server.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "graphql": "16.15.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "allure-playwright": "3.15.0"
+  }
+}
