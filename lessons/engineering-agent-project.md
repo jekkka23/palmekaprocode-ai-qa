@@ -40,6 +40,9 @@
 - [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
 - [tests/pickup-order/helpers/functions_pickup_order_ui.js](../tests/pickup-order/helpers/functions_pickup_order_ui.js)
 - [pickup-ci.js](../pickup-ci.js)
+- [Правило выдачи](../docs/knowledge/pickup-contract.md)
+- [tests/pickup-order/helpers/functions_pickup_order_api.js](../tests/pickup-order/helpers/functions_pickup_order_api.js)
+- [tests/pickup-order/helpers/assertions.js](../tests/pickup-order/helpers/assertions.js)
 
 ## Команды из урока
 

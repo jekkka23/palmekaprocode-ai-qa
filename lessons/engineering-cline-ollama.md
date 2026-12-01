@@ -8,7 +8,7 @@
 
 - Проверить запуск Ollama, наличие модели и ответ на короткий запрос из Cline.
 - Настроить модели для Plan и Act с учетом доступной памяти и проверить каждую отдельно.
-- Приложить учебную спеку и сверить объяснение агента с фактическими проверками API и UI.
+- Приложить спеку, два флоу и файл ассертов. Сверить ответ агента с реальными проверками API и UI.
 
 ## Что используем и зачем
 
@@ -37,6 +37,24 @@ Ollama запускает модель у вас на компьютере. Clin
 
 - [ollama-check.js](../ollama-check.js)
 - [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
+- [tests/pickup-order/helpers/functions_pickup_order_api.js](../tests/pickup-order/helpers/functions_pickup_order_api.js)
+- [tests/pickup-order/helpers/functions_pickup_order_ui.js](../tests/pickup-order/helpers/functions_pickup_order_ui.js)
+- [tests/pickup-order/helpers/assertions.js](../tests/pickup-order/helpers/assertions.js)
+
+## Разбор ожиданий API и UI
+
+Попросите агента назвать реквест API, ожидаемый HTTP-статус и тело ответа. Для UI попросите назвать метод Playwright и ожидаемый текст. В обоих случаях агент должен сослаться на путь к файлу и имя функции. Задача ограничена приложенным кодом.
+
+Сверьте ответ с `assertReadyOrder` и `assertReady`. У API ожидаются HTTP 200 и JSON `{"id":"P-17","status":"ready"}`. У UI метод `toHaveText("ready")` проверяет текст на экране.
+
+В новом диалоге Cline выберите Plan и приложите все четыре файла через `@`.
+
+```text
+Use only the attached files. If a file required for the answer is missing, name it. Do not run commands or edit files.
+Name the API request whose result is checked and state the expected HTTP status and response body.
+Name the Playwright matcher used to check the displayed order status and state the expected text.
+For each answer, cite the function and the repo-relative path that contains the check.
+```
 
 ## Команды из урока
 

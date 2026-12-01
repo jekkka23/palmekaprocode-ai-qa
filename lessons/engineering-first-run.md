@@ -28,6 +28,22 @@
 
 Спека `tests/setup-smoke/setup-smoke.spec.js` вызывает флоу из `helpers/functions_setup_smoke.js`. На первом шаге Page Object создает карточку в Chromium через `page.setContent`. На втором ассерт из `helpers/assertions.js` сверяет статус с правилом через `toHaveText("ready")`. ИИ можно попросить найти эту строку и объяснить, почему тест проходит с `ready` и падает с `pending`. Сверьте ответ с кодом и отчетом Playwright.
 
+LLM - языковая модель, которая получает вопрос и доступный ей контекст и генерирует ответ по токенам. Промпт - инструкция для модели. Укажите задачу, файлы, формат ответа и допустимые действия. Для первого запроса приложите спеку, флоу и ассерт. Попросите назвать `toHaveText`, ожидание `ready` и результат при `ready` и `pending`. Если у модели нет файла, она должна указать, какого контекста не хватает.
+
+В Cline выберите Plan. С помощью `@` добавьте три файла из списка ниже, затем отправьте запрос со страницы про локальную модель. Сравните ответ с двумя отчетами. Если подключение к модели пока не работает, переходите к упражнению на Node.js.
+
+```text
+Use the attached spec, flow and assertions.js to identify the matcher and its expected text. Do not edit files or run commands.
+Rule PICKUP-02: an order can be picked up only when it is ready.
+There are two separate runs of the same test. In the first run the displayed status is ready. In the second run it is pending. For each run compare the displayed status with the same expected text.
+If an attachment is missing, reply with its name. Otherwise fill in all three lines below:
+Assertion: <matcher> expects <text>
+ready: <PASS or FAIL>
+pending: <PASS or FAIL>
+```
+
+Сверьте три факта в ответе, даже если модель оформила его списком. Метод `toHaveText` ожидает `ready`. При `ready` тест проходит, при `pending` падает.
+
 [Тренажер проверки статуса P-17](https://palmekaprocode.ru/practice/pickup-order-practice) · [От ручной проверки к автотесту](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-first-run?page=2)
 
 ## Маршрут урока
@@ -37,7 +53,7 @@
 - Зачем в этом уроке ИИ
 - Как ручная проверка становится автотестом
 - Зачем запускать один тест дважды
-- Как объяснить этот тест ИИ
+- Что такое LLM и как составить промпт
 - 1. Установите VS Code, Node.js и Git
 - 2. Склонируйте репозиторий курса
 - 3. Откройте готовые файлы в VS Code
