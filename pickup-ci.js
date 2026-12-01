@@ -32,7 +32,7 @@ try {
   // Соединение с уже запущенным на этом порту чужим процессом не считаем готовностью своего стенда.
 
   report.phase = "health";
-  const response = await fetch(baseURL + "/api/orders/P-17", { signal: AbortSignal.timeout(5_000) });
+  const response = await fetch(baseURL + "/api/orders/17", { signal: AbortSignal.timeout(5_000) });
   if (!response.ok) throw new Error("Проверка доступности вернула HTTP " + response.status);
   // Перед тестами проверяем, что API отвечает. Ожидаемый статус заказа проверит сам тест.
 

@@ -13,12 +13,12 @@ async function readOrder(id) {
   // HTTP-статус и данные заказа проверяются отдельно.
 }
 
-const existing = await readOrder("P-17");
+const existing = await readOrder("17");
 assert.equal(existing.http, 200);
-assert.deepEqual(existing.body, { id: "P-17", status: "ready" });
+assert.deepEqual(existing.body, { id: "17", status: "ready" });
 // Транспортный успех и бизнес-состояние должны подтвердиться одновременно.
 
-const missing = await readOrder("P-999");
+const missing = await readOrder("999");
 assert.equal(missing.http, 404);
-console.log("P-17: HTTP 200, ready | P-999: HTTP 404");
+console.log("Заказ № 17: HTTP 200, ready | Заказ № 999: HTTP 404");
 // Строка появляется только после прохождения обоих путей.

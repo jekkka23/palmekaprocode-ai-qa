@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 // assert останавливает скрипт, если полученный ответ нарушает проверяемый контракт.
 
-const requirement = { id: "PICKUP-01", resultAtLimit: "expired", limitHours: 72 };
+const requirement = { id: "storage-time-limit", resultAtLimit: "expired", limitHours: 72 };
 // Требование содержит идентификатор, границу и ожидаемый статус на границе.
 
 const system = "Верни JSON с полями requirementId, ageHours, expectedStatus. Не добавляй фактов.";
@@ -23,7 +23,7 @@ function validate(answer) {
   return result;
 }
 
-const answer = '{"requirementId":"PICKUP-01","ageHours":72,"expectedStatus":"expired"}';
+const answer = '{"requirementId":"storage-time-limit","ageHours":72,"expectedStatus":"expired"}';
 // Подставляем сохраненный ответ для повторяемой проверки промпта.
 
 console.log(system, user);

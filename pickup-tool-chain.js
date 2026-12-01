@@ -16,7 +16,7 @@ if (total > budget) {
 }
 // При отказе ни одна роль не получает запрос.
 
-const result = execFileSync(process.execPath, ["pickup-read-rule.js", "PICKUP-02"], { encoding: "utf8" });
+const result = execFileSync(process.execPath, ["pickup-read-rule.js", "ready-for-pickup"], { encoding: "utf8" });
 const evidence = JSON.parse(result);
 // Результат чтения передаем как маленький структурированный артефакт.
 
@@ -24,7 +24,7 @@ const candidate = { id: evidence.id, expected: proposed };
 // Роль исполнения в этом упражнении представлена фиксированным предложением.
 
 const [verifiedStatus] = evidence.rule.match(/\b(?:ready|pending)\b/g) ?? [];
-const accepted = evidence.id === "PICKUP-02" && verifiedStatus === candidate.expected;
+const accepted = evidence.id === "ready-for-pickup" && verifiedStatus === candidate.expected;
 console.log(JSON.stringify({ candidate, source: evidence.source, total, decision: accepted ? "accepted" : "rejected" }));
 // Ревью сопоставляет предложение с фактом, полученным первым инструментом.
 

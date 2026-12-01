@@ -1,8 +1,8 @@
 import { readFile } from "node:fs/promises";
 // Инструмент читает один известный учебный документ из корня проекта.
 
-const id = process.argv[2] ?? "PICKUP-02";
-if (id !== "PICKUP-02") {
+const id = process.argv[2] ?? "ready-for-pickup";
+if (id !== "ready-for-pickup") {
   console.error("UNKNOWN_REQUIREMENT: " + id);
   process.exit(2);
 }

@@ -62,11 +62,11 @@ node pickup-ci.js
 Прочитать известное правило
 
 ```text
-node pickup-read-rule.js PICKUP-02
+node pickup-read-rule.js ready-for-pickup
 ```
 
 Проверить ответ на неизвестный ID
 
 ```text
-node pickup-read-rule.js PICKUP-99
+node pickup-read-rule.js unknown-rule
 ```

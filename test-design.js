@@ -10,9 +10,9 @@ function pickupStatus(ageHours) {
 }
 
 const cases = [
-  { id: "PICKUP-01-LOWER", input: 71, expected: "ready" },
-  { id: "PICKUP-01-ON", input: 72, expected: "expired" },
-  { id: "PICKUP-01-UPPER", input: 73, expected: "expired" },
+  { id: "before-storage-limit", input: 71, expected: "ready" },
+  { id: "at-storage-limit", input: 72, expected: "expired" },
+  { id: "after-storage-limit", input: 73, expected: "expired" },
 ];
 // Ожидания фиксируем по требованию. Они не вычисляются той же формулой, что и результат.
 

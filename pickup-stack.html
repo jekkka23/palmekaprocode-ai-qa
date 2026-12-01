@@ -7,7 +7,7 @@
 <body>
   <main>
     <h1>Пункт выдачи</h1>
-    <button id="load-order" type="button">Проверить заказ P-17</button>
+    <button id="load-order" type="button">Проверить заказ № 17</button>
     <p id="order-status" role="status">Заказ еще не загружен</p>
     <!-- Кнопка запускает запрос. В абзаце рядом появится результат. -->
   </main>
@@ -21,7 +21,7 @@
       // Сразу показываем, что действие началось.
 
       try {
-        const response = await fetch("/api/orders/P-17");
+        const response = await fetch("/api/orders/17");
         // fetch отправляет GET на тот же адрес сервера, с которого загружена страница.
 
         if (!response.ok) throw new Error("HTTP " + response.status);

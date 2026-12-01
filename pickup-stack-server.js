@@ -16,7 +16,7 @@ const db = new PGlite();
 await db.exec("CREATE TABLE pickup_orders (id text PRIMARY KEY, status text NOT NULL)");
 // Создаем таблицу. PRIMARY KEY задает уникальный номер заказа.
 
-await db.query("INSERT INTO pickup_orders (id, status) VALUES ($1, $2)", ["P-17", process.argv[2] ?? "ready"]);
+await db.query("INSERT INTO pickup_orders (id, status) VALUES ($1, $2)", ["17", process.argv[2] ?? "ready"]);
 // Добавляем исходные данные. Первый аргумент после имени файла меняет статус для эксперимента.
 
 function sendJson(response, status, body) {
@@ -40,7 +40,7 @@ const server = createServer(async (request, response) => {
   const orderPath = "/api/orders/";
   if (request.method === "GET" && request.url?.startsWith(orderPath)) {
     const id = request.url.slice(orderPath.length);
-    // Адрес P-17 после префикса становится параметром запроса к базе.
+    // Адрес 17 после префикса становится параметром запроса к базе.
 
     try {
       const result = await db.query("SELECT id, status FROM pickup_orders WHERE id = $1", [id]);

@@ -11,7 +11,7 @@ if (!Object.hasOwn(endpoints, provider)) throw new Error("Неизвестный
 if (!["fixture", "rate-limit", "live"].includes(mode)) throw new Error("Неизвестный режим");
 // Явный режим live нужен для отправки запроса. Тестовые режимы работают с Response из Node.js.
 
-const prompt = "In the pickup lab, P-17 may be issued only when its status is ready. Return the word ready.";
+const prompt = "In the pickup lab, 17 may be issued only when its status is ready. Return the word ready.";
 let response = new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }));
 if (mode === "rate-limit") response = new Response("", { status: 429 });
 // Контрольные ответы дают возможность проверить обработку успеха и лимита без сети.

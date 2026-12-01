@@ -10,7 +10,7 @@ export async function checkPickupPage(page, baseURL, test) {
   });
 
   await test.step("Шаг 2. Найти заказ и проверить ответ API", async () => {
-    const response = await pickupPage.loadOrder(baseURL + "/orders/P-17");
+    const response = await pickupPage.loadOrder(baseURL + "/orders/17");
     await assertReadyOrder(response);
     console.log("Шаг 2. По клику получен готовый заказ");
   });

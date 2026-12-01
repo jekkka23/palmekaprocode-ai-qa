@@ -9,14 +9,14 @@ function applyEvent(order, event) {
   // Для новой версии обновляем статус и номер версии вместе.
 }
 
-const before = { id: "P-17", status: "ready", version: 1 };
-const issued = { orderId: "P-17", status: "issued", version: 2 };
-const stale = { orderId: "P-17", status: "ready", version: 1 };
+const before = { id: "17", status: "ready", version: 1 };
+const issued = { orderId: "17", status: "issued", version: 2 };
+const stale = { orderId: "17", status: "ready", version: 1 };
 // Воспроизводим нормальную доставку, повтор и позднее старое сообщение.
 
 const after = [issued, issued, stale].reduce(applyEvent, before);
 // Сворачиваем последовательность событий, чтобы сверить итоговое состояние.
 
-assert.deepEqual(after, { id: "P-17", status: "issued", version: 2 });
+assert.deepEqual(after, { id: "17", status: "issued", version: 2 });
 console.log(JSON.stringify(after));
 // Идемпотентность проверяем по состоянию заказа, без зависимости от номера доставки.

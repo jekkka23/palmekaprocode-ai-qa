@@ -5,6 +5,6 @@ export class SetupSmokePage {
   }
 
   async open(shownStatus) {
-    await this.page.setContent("<main><h1>Заказ P-17</h1><output aria-label='Статус заказа'>" + shownStatus + "</output></main>");
+    await this.page.setContent("<main><h1>Заказ № 17</h1><output aria-label='Статус заказа'>" + shownStatus + "</output></main>");
   }
 }

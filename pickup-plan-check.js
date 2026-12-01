@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 // Получаем план как данные. Команды из него пока не выполняются.
 
 const plan = JSON.parse(await readFile("pickup-plan.json", "utf8"));
-assert.equal(plan.requirement, "PICKUP-02");
+assert.equal(plan.requirement, "ready-for-pickup");
 assert.equal(plan.expected, "ready");
 // Правило продукта и ожидаемое значение фиксированы до работы модели.
 

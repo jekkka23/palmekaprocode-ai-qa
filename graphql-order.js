@@ -3,14 +3,14 @@ import { buildSchema, graphql } from "graphql";
 // Используем GraphQL-движок с настоящей схемой, без сервера и базы.
 
 const schema = buildSchema("type Query { order(id: ID!): Order } type Order { id: ID!, status: String! }");
-const rootValue = { order: ({ id }) => id === "P-17" ? { id, status: "ready" } : null };
+const rootValue = { order: ({ id }) => id === "17" ? { id, status: "ready" } : null };
 // Поле order принимает обязательный ID, а неизвестному ID соответствует null.
 
 const result = await graphql({
   schema,
   rootValue,
   source: "query Lookup($id: ID!) { order(id: $id) { status } }",
-  variableValues: { id: "P-17" },
+  variableValues: { id: "17" },
 });
 // Переменная передает данные отдельно от документа запроса. Выбираем только status.
 

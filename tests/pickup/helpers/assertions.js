@@ -7,5 +7,5 @@ export async function assertReady(status) {
 
 export async function assertReadyOrder(response) {
   expect(response.status()).toBe(200);
-  expect(await response.json()).toEqual({ id: "P-17", status: "ready" });
+  expect(await response.json()).toEqual({ id: "17", status: "ready" });
 }

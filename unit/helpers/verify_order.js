@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-const requirement = { id: "PICKUP-02", expectedStatus: "ready" };
+const requirement = { id: "ready-for-pickup", expectedStatus: "ready" };
 const approvedPlan = ["readOrder", "assertStatus"];
 // Контракт хранит ожидаемый статус. Список шагов описывает разрешенные действия.
 

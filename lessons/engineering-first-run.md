@@ -19,12 +19,14 @@
 
 ## Первые две страницы
 
-Заказ P-17 уже готов. По правилу PICKUP-02 его карточка должна показывать `ready`.
+Заказ № 17 уже собрали. Сотрудник должен увидеть в карточке статус "Готов к выдаче".
 
 1. Откройте тренажер по ссылке в тренировочном поле. Для входа используйте аккаунт с доступом к курсу.
-2. Оставьте выбранным "Обычный сценарий" и нажмите "Открыть карточку P-17". В обоих полях отображается `ready`. Нажмите "Совпадает".
-3. Выберите "Контрольный сценарий" и снова нажмите "Открыть карточку P-17". Ожидание остается `ready`, на экране виден `pending`. Нажмите "Есть расхождение".
+2. Оставьте выбранным вариант "Без ошибки" и нажмите "Открыть карточку заказа". В обоих полях отображается "Готов к выдаче". Нажмите "Совпадает".
+3. Выберите вариант "С ошибкой" и снова нажмите "Открыть карточку заказа". Ожидаем "Готов к выдаче", на экране видно "Еще готовится". Нажмите "Есть расхождение".
 4. Вернитесь в урок и перейдите на вторую страницу.
+
+В коде "Готов к выдаче" записывается как `ready`, "Еще готовится" как `pending`. Заказ № 17 представлен полем `id` со значением `"17"`. Правило "Выдача готового заказа" в репе называется `ready-for-pickup`.
 
 Спека `tests/setup-smoke/setup-smoke.spec.js` вызывает флоу из `helpers/functions_setup_smoke.js`. На первом шаге Page Object создает карточку в Chromium через `page.setContent`. На втором ассерт из `helpers/assertions.js` сверяет статус с правилом через `toHaveText("ready")`. ИИ можно попросить найти эту строку и объяснить, почему тест проходит с `ready` и падает с `pending`. Сверьте ответ с кодом и отчетом Playwright.
 
@@ -34,7 +36,7 @@ LLM - языковая модель, которая получает вопро�
 
 ```text
 Use the attached spec, flow and assertions.js to identify the matcher and its expected text. Do not edit files or run commands.
-Rule PICKUP-02: an order can be picked up only when it is ready.
+Rule ready-for-pickup: an order can be picked up only when it is ready.
 There are two separate runs of the same test. In the first run the displayed status is ready. In the second run it is pending. For each run compare the displayed status with the same expected text.
 If an attachment is missing, reply with its name. Otherwise fill in all three lines below:
 Assertion: <matcher> expects <text>
@@ -44,12 +46,12 @@ pending: <PASS or FAIL>
 
 Сверьте три факта в ответе, даже если модель оформила его списком. Метод `toHaveText` ожидает `ready`. При `ready` тест проходит, при `pending` падает.
 
-[Тренажер проверки статуса P-17](https://palmekaprocode.ru/practice/pickup-order-practice) · [От ручной проверки к автотесту](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-first-run?page=2)
+[Проверка готовности заказа](https://palmekaprocode.ru/practice/pickup-order-practice) · [От ручной проверки к автотесту](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-first-run?page=2)
 
 ## Маршрут урока
 
 - С чего начинается курс
-- Как понять, что показывает карточка
+- Когда заказ можно выдать
 - Зачем в этом уроке ИИ
 - Как ручная проверка становится автотестом
 - Зачем запускать один тест дважды

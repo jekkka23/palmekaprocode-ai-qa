@@ -118,25 +118,25 @@ node pickup-stack-server.js
 Известный заказ на Mac
 
 ```text
-curl -i http://127.0.0.1:43863/api/orders/P-17
+curl -i http://127.0.0.1:43863/api/orders/17
 ```
 
 Известный заказ в PowerShell
 
 ```text
-curl.exe -i http://127.0.0.1:43863/api/orders/P-17
+curl.exe -i http://127.0.0.1:43863/api/orders/17
 ```
 
 Неизвестный заказ на Mac
 
 ```text
-curl -i http://127.0.0.1:43863/api/orders/P-999
+curl -i http://127.0.0.1:43863/api/orders/999
 ```
 
 Неизвестный заказ в PowerShell
 
 ```text
-curl.exe -i http://127.0.0.1:43863/api/orders/P-999
+curl.exe -i http://127.0.0.1:43863/api/orders/999
 ```
 
 Из первого терминала запускайте только один экземпляр сервера за раз.

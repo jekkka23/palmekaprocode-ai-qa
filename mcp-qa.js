@@ -10,11 +10,11 @@ const client = new Client({ name: "palmeka-qa-lab", version: "1.0.0" });
 
 server.registerTool("read_requirement", {
   description: "Вернуть учебное правило выдачи заказа",
-  inputSchema: { id: z.enum(["PICKUP-01", "PICKUP-02"]) },
+  inputSchema: { id: z.enum(["storage-time-limit", "ready-for-pickup"]) },
 }, ({ id }) => {
   const rules = {
-    "PICKUP-01": "Срок хранения составляет 72 часа.",
-    "PICKUP-02": "Выдача доступна для статуса ready.",
+    "storage-time-limit": "Срок хранения составляет 72 часа.",
+    "ready-for-pickup": "Выдача доступна для статуса ready.",
   };
   return { content: [{ type: "text", text: rules[id] }] };
 });
@@ -30,7 +30,7 @@ try {
   console.log(tools.map(tool => tool.name).join(", "));
   // Клиент получает список инструментов, который приложение может показать модели.
 
-  const result = await client.callTool({ name: "read_requirement", arguments: { id: "PICKUP-01" } });
+  const result = await client.callTool({ name: "read_requirement", arguments: { id: "storage-time-limit" } });
   console.log(result.content[0].text);
   // Клиент вызывает выбранный инструмент с аргументами и читает текст результата.
 } finally {

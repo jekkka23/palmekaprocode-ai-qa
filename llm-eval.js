@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 // Ассерты проверят, что оценщик помечает хороший и два разных плохих результата.
 
 const dataset = [
-  { id: "boundary", expected: "expired", source: "PICKUP-01", answer: { status: "expired", source: "PICKUP-01" } },
-  { id: "wrong-status", expected: "expired", source: "PICKUP-01", answer: { status: "ready", source: "PICKUP-01" } },
-  { id: "unknown-source", expected: "expired", source: "PICKUP-01", answer: { status: "expired", source: "PICKUP-99" } },
+  { id: "boundary", expected: "expired", source: "storage-time-limit", answer: { status: "expired", source: "storage-time-limit" } },
+  { id: "wrong-status", expected: "expired", source: "storage-time-limit", answer: { status: "ready", source: "storage-time-limit" } },
+  { id: "unknown-source", expected: "expired", source: "storage-time-limit", answer: { status: "expired", source: "unknown-rule" } },
 ];
 // Фикстуры имитируют корректный ответ, ошибку смысла и выдуманную ссылку.
 

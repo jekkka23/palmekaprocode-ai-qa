@@ -5,7 +5,7 @@ export async function checkPickupStatus(page, test) {
   const card = new SetupSmokePage(page);
   const shownStatus = process.env.PICKUP_ACTUAL_STATUS ?? "ready";
 
-  await test.step("Шаг 1. Открыть карточку заказа P-17", async () => {
+  await test.step("Шаг 1. Открыть карточку заказа № 17", async () => {
     await card.open(shownStatus);
     console.log("Шаг 1. Карточка заказа открыта");
   });
