@@ -240,7 +240,7 @@ npx.cmd playwright test tests/setup-smoke/setup-smoke.spec.js
 PICKUP_ACTUAL_STATUS=pending npx playwright test tests/setup-smoke/setup-smoke.spec.js
 ```
 
-Ожидаем 1 failed и сообщение Expected: ready, Received: pending.
+Ожидаем `1 failed` и сообщение "Заказ должен быть готов к выдаче". В отчете откройте тест "Сотрудник видит, что заказ готов к выдаче" и найдите `Expected: ready` и `Received: pending`.
 
 Подставить дефект в PowerShell
 

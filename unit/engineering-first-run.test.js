@@ -3,7 +3,7 @@ import { describe, test } from "node:test";
 import { verifyOrder } from "./helpers/verify_order.js";
 
 describe("Проверка плана и статуса заказа", () => {
-  test("Проверка статуса заказа по PICKUP-02", () => {
+  test("Статус заказа соответствует правилу выдачи", () => {
     const order = { id: "P-17", status: process.env.PICKUP_ACTUAL_STATUS ?? "ready" };
     // Переменная окружения позволяет воспроизвести неправильный ответ сервиса.
 
