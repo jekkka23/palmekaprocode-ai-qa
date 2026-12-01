@@ -8,6 +8,7 @@
 
 - Разобрать запуск одной команды в GitHub Actions, GitLab CI и Jenkins.
 - Найти артефакт красного прогона и связать его с джобой, коммитом и отчетом.
+- Определить, какие исходные файлы отчета передавать в Allure TestOps.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-ci-platforms)
 

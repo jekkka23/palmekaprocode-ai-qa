@@ -7,6 +7,7 @@
 ## Чему вы научитесь
 
 - Проверить общий клиент на учебных ответах Groq, Gemini и OpenRouter.
+- Подготовить настройки живого вызова и передать ключ через переменную окружения.
 - Воспроизвести HTTP 429 и отличить лимит от проблем с ключом, моделью или адресом.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-model-providers)
