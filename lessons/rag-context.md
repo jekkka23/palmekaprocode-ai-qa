@@ -27,18 +27,18 @@
 - Ожидаемый результат
 - Проверьте понимание
 - Откройте pickup-rag-sources.json
-- Откройте pickup-rag-index.mjs
+- Откройте pickup-rag-index.js
 - Отбросьте ответ без опоры на документы
 - Сравните смысл и совпадение слов
-- Откройте pickup-rag-vector.mjs
+- Откройте pickup-rag-vector.js
 - Проверьте порог и ошибку выбора
 
 ## Файлы
 
-- [rag-context.mjs](../rag-context.mjs)
+- [rag-context.js](../rag-context.js)
 - [pickup-rag-sources.json](../pickup-rag-sources.json)
-- [pickup-rag-index.mjs](../pickup-rag-index.mjs)
-- [pickup-rag-vector.mjs](../pickup-rag-vector.mjs)
+- [pickup-rag-index.js](../pickup-rag-index.js)
+- [pickup-rag-vector.js](../pickup-rag-vector.js)
 
 ## Команды из урока
 
@@ -47,25 +47,25 @@
 Найти правило хранения
 
 ```text
-node pickup-rag-index.mjs "Какой срок хранения?"
+node pickup-rag-index.js "Какой срок хранения?"
 ```
 
 Найти правило выдачи
 
 ```text
-node pickup-rag-index.mjs "Когда доступна выдача?"
+node pickup-rag-index.js "Когда доступна выдача?"
 ```
 
 Проверить отсутствие факта
 
 ```text
-node pickup-rag-index.mjs "Как сменить адрес?"
+node pickup-rag-index.js "Как сменить адрес?"
 ```
 
 Проверить два равных результата
 
 ```text
-node pickup-rag-index.mjs "Срок и выдача"
+node pickup-rag-index.js "Срок и выдача"
 ```
 
 Из корня проекта. Последние две команды нужны только для локальной модели.
@@ -73,19 +73,19 @@ node pickup-rag-index.mjs "Срок и выдача"
 Проверить выбор документа о хранении
 
 ```text
-node pickup-rag-vector.mjs fixture storage
+node pickup-rag-vector.js fixture storage
 ```
 
 Проверить выбор документа о выдаче
 
 ```text
-node pickup-rag-vector.mjs fixture pickup
+node pickup-rag-vector.js fixture pickup
 ```
 
 Проверить отказ без подходящего источника
 
 ```text
-node pickup-rag-vector.mjs fixture unknown
+node pickup-rag-vector.js fixture unknown
 ```
 
 Загрузить локальную модель эмбеддингов
@@ -97,7 +97,7 @@ ollama pull embeddinggemma
 Сравнить результат с локальной моделью
 
 ```text
-node pickup-rag-vector.mjs live pickup
+node pickup-rag-vector.js live pickup
 ```
 
 Откройте терминал в папке palmeka-ai-qa. Выполняйте команды сверху вниз.
@@ -105,17 +105,17 @@ node pickup-rag-vector.mjs live pickup
 Найти условие о сроке хранения
 
 ```text
-node rag-context.mjs
+node rag-context.js
 ```
 
 Найти правило выдачи
 
 ```text
-node rag-context.mjs "Когда возможна выдача?"
+node rag-context.js "Когда возможна выдача?"
 ```
 
 Проверить вопрос вне базы
 
 ```text
-node rag-context.mjs "Сколько стоит доставка?"
+node rag-context.js "Сколько стоит доставка?"
 ```

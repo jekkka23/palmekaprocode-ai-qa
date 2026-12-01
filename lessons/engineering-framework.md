@@ -30,16 +30,24 @@
 - Проверьте, что набор ловит дефект
 - Что проверить перед ревью
 - Проверка входа и подготовленная сессия
-- Откройте tests/pickup-session.spec.js
+- Откройте tests/pickup-session/pickup-session.spec.js
 - Проверьте два независимых отказа
 
 ## Файлы
 
-- [tests/pickup-order.page.js](../tests/pickup-order.page.js)
-- [tests/pickup-order.fixtures.js](../tests/pickup-order.fixtures.js)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
-- [tests/pickup-session.spec.js](../tests/pickup-session.spec.js)
+- [tests/pickup-order/pages/pickup_order_page.js](../tests/pickup-order/pages/pickup_order_page.js)
+- [tests/pickup-order/helpers/fixtures.js](../tests/pickup-order/helpers/fixtures.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
+- [tests/pickup-session/pickup-session.spec.js](../tests/pickup-session/pickup-session.spec.js)
 - [playwright.config.js](../playwright.config.js)
+- [tests/pickup-order/helpers/functions_pickup_order_api.js](../tests/pickup-order/helpers/functions_pickup_order_api.js)
+- [tests/pickup-order/helpers/functions_pickup_order_ui.js](../tests/pickup-order/helpers/functions_pickup_order_ui.js)
+- [tests/pickup-order/helpers/assertions.js](../tests/pickup-order/helpers/assertions.js)
+- [tests/pickup-session/pages/pickup_session_page.js](../tests/pickup-session/pages/pickup_session_page.js)
+- [tests/pickup-session/helpers/session.js](../tests/pickup-session/helpers/session.js)
+- [tests/pickup-session/helpers/functions_pickup_guest.js](../tests/pickup-session/helpers/functions_pickup_guest.js)
+- [tests/pickup-session/helpers/functions_pickup_logout.js](../tests/pickup-session/helpers/functions_pickup_logout.js)
+- [tests/pickup-session/helpers/assertions.js](../tests/pickup-session/helpers/assertions.js)
 
 ## Команды из урока
 
@@ -48,7 +56,7 @@
 Запустить сервер
 
 ```text
-node pickup-stack-server.mjs
+node pickup-stack-server.js
 ```
 
 Дождитесь строки с адресом http://127.0.0.1:43863.
@@ -58,25 +66,25 @@ node pickup-stack-server.mjs
 Обе проверки на Mac
 
 ```text
-npx playwright test tests/pickup-order.spec.js
+npx playwright test tests/pickup-order/pickup-order.spec.js
 ```
 
 Обе проверки в PowerShell
 
 ```text
-npx.cmd playwright test tests/pickup-order.spec.js
+npx.cmd playwright test tests/pickup-order/pickup-order.spec.js
 ```
 
 Только API на Mac
 
 ```text
-npx playwright test tests/pickup-order.spec.js --grep "API возвращает"
+npx playwright test tests/pickup-order/pickup-order.spec.js --grep "API возвращает"
 ```
 
 Только API в PowerShell
 
 ```text
-npx.cmd playwright test tests/pickup-order.spec.js --grep "API возвращает"
+npx.cmd playwright test tests/pickup-order/pickup-order.spec.js --grep "API возвращает"
 ```
 
 Первая команда для терминала с сервером. Команду отчета запускайте во втором терминале после повторного теста.
@@ -84,7 +92,7 @@ npx.cmd playwright test tests/pickup-order.spec.js --grep "API возвраща�
 Подставить неправильный статус
 
 ```text
-node pickup-stack-server.mjs pending
+node pickup-stack-server.js pending
 ```
 
 Отчет на Mac
@@ -104,5 +112,5 @@ npx.cmd playwright show-report
 Запустить только тесты сессии
 
 ```text
-npx playwright test tests/pickup-session.spec.js
+npx playwright test tests/pickup-session/pickup-session.spec.js
 ```

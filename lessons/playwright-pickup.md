@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-В tests/pickup.spec.mjs есть учебный сервер, к которому Playwright обращается двумя способами. Один тест отправит запрос напрямую, второй нажмет кнопку в браузере. Так можно отдельно проверить ответ сервера и то, что увидит человек.
+В tests/pickup/pickup.spec.js есть учебный сервер, к которому Playwright обращается двумя способами. Один тест отправит запрос напрямую, второй нажмет кнопку в браузере. Так можно отдельно проверить ответ сервера и то, что увидит человек.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/playwright-pickup)
 
@@ -28,7 +28,12 @@
 
 ## Файлы
 
-- [tests/pickup.spec.mjs](../tests/pickup.spec.mjs)
+- [tests/pickup/pickup.spec.js](../tests/pickup/pickup.spec.js)
+- [tests/pickup/pages/pickup_page.js](../tests/pickup/pages/pickup_page.js)
+- [tests/pickup/helpers/server.js](../tests/pickup/helpers/server.js)
+- [tests/pickup/helpers/functions_pickup_api.js](../tests/pickup/helpers/functions_pickup_api.js)
+- [tests/pickup/helpers/functions_pickup_ui.js](../tests/pickup/helpers/functions_pickup_ui.js)
+- [tests/pickup/helpers/assertions.js](../tests/pickup/helpers/assertions.js)
 
 ## Команды из урока
 
@@ -37,11 +42,11 @@
 Запустить API- и UI-тесты на Mac
 
 ```text
-npx playwright test tests/pickup.spec.mjs --reporter=list
+npx playwright test tests/pickup/pickup.spec.js --reporter=list
 ```
 
 Запустить API- и UI-тесты в PowerShell
 
 ```text
-npx.cmd playwright test tests/pickup.spec.mjs --reporter=list
+npx.cmd playwright test tests/pickup/pickup.spec.js --reporter=list
 ```

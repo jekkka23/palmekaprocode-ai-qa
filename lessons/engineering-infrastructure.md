@@ -12,7 +12,7 @@
 
 ## Что используем и зачем
 
-Для API- и UI-проверок раньше держали отдельно сервер и терминал с тестами. Скрипт pickup-ci.mjs объединяет эти шаги и пишет pickup-run.json с фазой и кодом завершения. По файлу сможем отличить ошибку запуска от падения теста.
+Для API- и UI-проверок раньше держали отдельно сервер и терминал с тестами. Скрипт pickup-ci.js объединяет эти шаги и пишет pickup-run.json с фазой и кодом завершения. По файлу сможем отличить ошибку запуска от падения теста.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-infrastructure)
 
@@ -24,7 +24,7 @@
 - Зачем нужны соседние сервисы
 - Проверьте доступы руками до подключения агента
 - Проверьте файлы в клоне курса
-- Откройте pickup-ci.mjs
+- Откройте pickup-ci.js
 - Штатный прогон и контрольный дефект
 - Отделите сбой среды от дефекта продукта
 - Как дать агенту задачу на разбор
@@ -35,8 +35,8 @@
 
 ## Файлы
 
-- [pickup-ci.mjs](../pickup-ci.mjs)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
+- [pickup-ci.js](../pickup-ci.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
 
 ## Команды из урока
 
@@ -45,7 +45,7 @@
 Штатный прогон
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Ожидаем 2 passed и exitCode 0 в pickup-run.json.
@@ -53,7 +53,7 @@ node pickup-ci.mjs
 Прогон с дефектом данных
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Ожидаем 2 failed, phase tests и exitCode 1.
@@ -69,7 +69,7 @@ node -p "require('./pickup-run.json')"
 Выполнить штатный набор
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Сохранить штатный результат
@@ -81,7 +81,7 @@ node -e "require('node:fs').copyFileSync('pickup-run.json', 'pickup-baseline.jso
 Выполнить контрольное падение
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Сохранить результат падения

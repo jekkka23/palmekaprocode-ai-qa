@@ -32,8 +32,8 @@
 ## Файлы
 
 - [pickup-plan.json](../pickup-plan.json)
-- [pickup-plan-check.mjs](../pickup-plan-check.mjs)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-plan-check.js](../pickup-plan-check.js)
+- [pickup-ci.js](../pickup-ci.js)
 
 ## Команды из урока
 
@@ -42,13 +42,13 @@
 Проверить план
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
 Запустить тесты
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Из корня проекта после восстановления плана.
@@ -56,7 +56,7 @@ node pickup-ci.mjs
 Увидеть провал контракта
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Из учебной папки с готовой базовой установкой.
@@ -70,11 +70,11 @@ npx --no-install playwright --version
 Проверить исходный план
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
 Собрать контрольный прогон
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```

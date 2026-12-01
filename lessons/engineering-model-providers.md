@@ -12,7 +12,7 @@
 
 ## Что используем и зачем
 
-Локальная модель уже была в Ollama. Здесь pickup-provider.mjs отправляет один учебный вопрос разным внешним провайдерам через общий формат запроса. Начнем с заранее сохраненных ответов, чтобы разобраться с успехом и лимитом до настройки ключа.
+Локальная модель уже была в Ollama. Здесь pickup-provider.js отправляет один учебный вопрос разным внешним провайдерам через общий формат запроса. Начнем с заранее сохраненных ответов, чтобы разобраться с успехом и лимитом до настройки ключа.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-model-providers)
 
@@ -23,7 +23,7 @@
 - Зачем нужен внешний провайдер
 - Адрес, ключ и модель
 - Коды ответа и ограничения
-- Откройте pickup-provider.mjs
+- Откройте pickup-provider.js
 - Запустите оба контрольных ответа
 - Подготовьте необязательный живой вызов
 - Зафиксируйте контракт вызова
@@ -32,7 +32,7 @@
 
 ## Файлы
 
-- [pickup-provider.mjs](../pickup-provider.mjs)
+- [pickup-provider.js](../pickup-provider.js)
 
 ## Команды из урока
 
@@ -41,19 +41,19 @@
 Штатная фикстура Groq
 
 ```text
-node pickup-provider.mjs groq fixture
+node pickup-provider.js groq fixture
 ```
 
 Та же фикстура Gemini
 
 ```text
-node pickup-provider.mjs gemini fixture
+node pickup-provider.js gemini fixture
 ```
 
 Проверка лимита OpenRouter
 
 ```text
-node pickup-provider.mjs openrouter rate-limit
+node pickup-provider.js openrouter rate-limit
 ```
 
 Из корня проекта, после настройки своего доступа.
@@ -61,7 +61,7 @@ node pickup-provider.mjs openrouter rate-limit
 Отправить учебный запрос в Groq
 
 ```text
-node --env-file=.env pickup-provider.mjs groq live
+node --env-file=.env pickup-provider.js groq live
 ```
 
 Из корня клона курса.
@@ -69,23 +69,23 @@ node --env-file=.env pickup-provider.mjs groq live
 Groq на учебном ответе
 
 ```text
-node pickup-provider.mjs groq fixture
+node pickup-provider.js groq fixture
 ```
 
 Gemini на учебном ответе
 
 ```text
-node pickup-provider.mjs gemini fixture
+node pickup-provider.js gemini fixture
 ```
 
 OpenRouter на учебном ответе
 
 ```text
-node pickup-provider.mjs openrouter fixture
+node pickup-provider.js openrouter fixture
 ```
 
 Воспроизвести ограничение
 
 ```text
-node pickup-provider.mjs openrouter rate-limit
+node pickup-provider.js openrouter rate-limit
 ```

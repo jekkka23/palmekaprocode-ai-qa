@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-У задачи есть условия. Иногда данные можно отправить во внешний сервис, иногда разрешен только локальный запуск. Скрипт pickup-placement.mjs сверяет доступность, разрешение и бюджет до реквеста. Сначала разберем три готовых профиля.
+У задачи есть условия. Иногда данные можно отправить во внешний сервис, иногда разрешен только локальный запуск. Скрипт pickup-placement.js сверяет доступность, разрешение и бюджет до реквеста. Сначала разберем три готовых профиля.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-model-infrastructure)
 
@@ -22,7 +22,7 @@
 - Планируйте ресурсы вокруг задачи
 - Разделите политику и клиент
 - Сравните результат в одинаковых условиях
-- Откройте pickup-placement.mjs
+- Откройте pickup-placement.js
 - Проверьте три ветки
 - Проверьте один разрешенный маршрут
 - Выберите профиль среды
@@ -31,9 +31,9 @@
 
 ## Файлы
 
-- [pickup-placement.mjs](../pickup-placement.mjs)
-- [ollama-check.mjs](../ollama-check.mjs)
-- [pickup-provider.mjs](../pickup-provider.mjs)
+- [pickup-placement.js](../pickup-placement.js)
+- [ollama-check.js](../ollama-check.js)
+- [pickup-provider.js](../pickup-provider.js)
 
 ## Команды из урока
 
@@ -42,19 +42,19 @@
 Задача с локальными данными
 
 ```text
-node pickup-placement.mjs private
+node pickup-placement.js private
 ```
 
 Доступный облачный вариант
 
 ```text
-node pickup-placement.mjs routine
+node pickup-placement.js routine
 ```
 
 Отказ при превышении бюджета
 
 ```text
-node pickup-placement.mjs overBudget
+node pickup-placement.js overBudget
 ```
 
 Из корня palmeka-ai-qa.
@@ -62,11 +62,11 @@ node pickup-placement.mjs overBudget
 Доступность локальной модели
 
 ```text
-node ollama-check.mjs
+node ollama-check.js
 ```
 
 Контроль совместимого ответа
 
 ```text
-node pickup-provider.mjs groq fixture
+node pickup-provider.js groq fixture
 ```

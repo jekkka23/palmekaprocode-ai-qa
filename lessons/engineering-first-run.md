@@ -15,6 +15,8 @@
 
 Для автотестов используйте один локальный клон. Установка и первый запуск описаны ниже.
 
+В `package.json` указано `"type": "module"`. Поэтому файлы `.js` в учебном проекте поддерживают `import` и `export`.
+
 ## Первые две страницы
 
 Заказ P-17 уже готов. По правилу PICKUP-02 его карточка должна показывать `ready`.
@@ -24,7 +26,7 @@
 3. Выберите "Контрольный сценарий" и снова нажмите "Открыть карточку P-17". Ожидание остается `ready`, на экране виден `pending`. Нажмите "Есть расхождение".
 4. Вернитесь в урок и перейдите на вторую страницу.
 
-Тест из `tests/setup-smoke.spec.js` создает свою карточку в Chromium через `page.setContent`, находит строку статуса и через `toHaveText("ready")` сверяет ее с правилом. ИИ можно попросить найти эту строку и объяснить, почему тест проходит с `ready` и падает с `pending`. Сверьте ответ с кодом и отчетом Playwright.
+Спека `tests/setup-smoke/setup-smoke.spec.js` вызывает флоу из `helpers/functions_setup_smoke.js`. На первом шаге Page Object создает карточку в Chromium через `page.setContent`. На втором ассерт из `helpers/assertions.js` сверяет статус с правилом через `toHaveText("ready")`. ИИ можно попросить найти эту строку и объяснить, почему тест проходит с `ready` и падает с `pending`. Сверьте ответ с кодом и отчетом Playwright.
 
 [Тренажер проверки статуса P-17](https://palmekaprocode.ru/practice/pickup-order-practice) · [От ручной проверки к автотесту](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-first-run?page=2)
 
@@ -59,10 +61,14 @@
 
 - [.gitignore](../.gitignore)
 - [playwright.config.js](../playwright.config.js)
-- [tests/setup-smoke.spec.js](../tests/setup-smoke.spec.js)
-- [engineering-first-run.test.mjs](../engineering-first-run.test.mjs)
+- [tests/setup-smoke/setup-smoke.spec.js](../tests/setup-smoke/setup-smoke.spec.js)
+- [unit/engineering-first-run.test.js](../unit/engineering-first-run.test.js)
 - [package.json](../package.json)
 - [package-lock.json](../package-lock.json)
+- [tests/setup-smoke/pages/setup_smoke_page.js](../tests/setup-smoke/pages/setup_smoke_page.js)
+- [tests/setup-smoke/helpers/functions_setup_smoke.js](../tests/setup-smoke/helpers/functions_setup_smoke.js)
+- [tests/setup-smoke/helpers/assertions.js](../tests/setup-smoke/helpers/assertions.js)
+- [unit/helpers/verify_order.js](../unit/helpers/verify_order.js)
 
 ## Команды из урока
 
@@ -215,7 +221,7 @@ npx.cmd playwright --version
 Штатный прогон на Mac
 
 ```text
-npx playwright test tests/setup-smoke.spec.js
+npx playwright test tests/setup-smoke/setup-smoke.spec.js
 ```
 
 Ожидаем 1 passed.
@@ -223,7 +229,7 @@ npx playwright test tests/setup-smoke.spec.js
 Штатный прогон в PowerShell
 
 ```text
-npx.cmd playwright test tests/setup-smoke.spec.js
+npx.cmd playwright test tests/setup-smoke/setup-smoke.spec.js
 ```
 
 Ожидаем 1 passed.
@@ -231,7 +237,7 @@ npx.cmd playwright test tests/setup-smoke.spec.js
 Подставить дефект на Mac
 
 ```text
-PICKUP_ACTUAL_STATUS=pending npx playwright test tests/setup-smoke.spec.js
+PICKUP_ACTUAL_STATUS=pending npx playwright test tests/setup-smoke/setup-smoke.spec.js
 ```
 
 Ожидаем 1 failed и сообщение Expected: ready, Received: pending.
@@ -239,7 +245,7 @@ PICKUP_ACTUAL_STATUS=pending npx playwright test tests/setup-smoke.spec.js
 Подставить дефект в PowerShell
 
 ```text
-$env:PICKUP_ACTUAL_STATUS="pending"; npx.cmd playwright test tests/setup-smoke.spec.js; Remove-Item Env:PICKUP_ACTUAL_STATUS
+$env:PICKUP_ACTUAL_STATUS="pending"; npx.cmd playwright test tests/setup-smoke/setup-smoke.spec.js; Remove-Item Env:PICKUP_ACTUAL_STATUS
 ```
 
 Ожидаем то же падение. Последняя часть команды убирает подмену для следующих запусков.
@@ -321,7 +327,7 @@ git status --short
 Штатный запуск, обе системы
 
 ```text
-node --test engineering-first-run.test.mjs
+node --test unit/engineering-first-run.test.js
 ```
 
 Ожидаем 3 пройденных теста.
@@ -329,7 +335,7 @@ node --test engineering-first-run.test.mjs
 Проверить дефект на Mac
 
 ```text
-PICKUP_ACTUAL_STATUS=pending node --test engineering-first-run.test.mjs
+PICKUP_ACTUAL_STATUS=pending node --test unit/engineering-first-run.test.js
 ```
 
 Ожидаем 2 пройденных теста и 1 падение.
@@ -337,7 +343,7 @@ PICKUP_ACTUAL_STATUS=pending node --test engineering-first-run.test.mjs
 Проверить дефект в PowerShell
 
 ```text
-$env:PICKUP_ACTUAL_STATUS="pending"; node --test engineering-first-run.test.mjs; Remove-Item Env:PICKUP_ACTUAL_STATUS
+$env:PICKUP_ACTUAL_STATUS="pending"; node --test unit/engineering-first-run.test.js; Remove-Item Env:PICKUP_ACTUAL_STATUS
 ```
 
 Ожидаем 2 пройденных теста и 1 падение.

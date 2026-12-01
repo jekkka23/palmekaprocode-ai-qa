@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Нужен ответ модели, который можно проверить автоматически. В prompt-contract.mjs зададим ей поля JSON, а затем JavaScript сравнит их с условием. Сначала разберем, каким должен быть один корректный ответ.
+Нужен ответ модели, который можно проверить автоматически. В prompt-contract.js зададим ей поля JSON, а затем JavaScript сравнит их с условием. Сначала разберем, каким должен быть один корректный ответ.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/prompt-contract)
 
@@ -28,7 +28,7 @@
 
 ## Файлы
 
-- [prompt-contract.mjs](../prompt-contract.mjs)
+- [prompt-contract.js](../prompt-contract.js)
 
 ## Команды из урока
 
@@ -37,5 +37,5 @@
 Запустить пример
 
 ```text
-node prompt-contract.mjs
+node prompt-contract.js
 ```

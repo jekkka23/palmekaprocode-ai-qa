@@ -12,7 +12,7 @@
 
 ## Что используем и зачем
 
-Агенту нужно получить правило по ID. MCP задает, как клиент находит инструмент и передает ему аргумент. В mcp-qa.mjs клиент и сервер работают вместе в учебном процессе, поэтому сначала можно разобрать один вызов целиком.
+Агенту нужно получить правило по ID. MCP задает, как клиент находит инструмент и передает ему аргумент. В mcp-qa.js клиент и сервер работают вместе в учебном процессе, поэтому сначала можно разобрать один вызов целиком.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/mcp-qa-tools)
 
@@ -28,14 +28,14 @@
 - Проверьте понимание
 - Разделите получение факта и решение
 - Отделите протокол от координации
-- Откройте pickup-tool-chain.mjs
+- Откройте pickup-tool-chain.js
 - Сверьте промежуточные результаты
 
 ## Файлы
 
-- [mcp-qa.mjs](../mcp-qa.mjs)
-- [pickup-tool-chain.mjs](../pickup-tool-chain.mjs)
-- [pickup-read-rule.mjs](../pickup-read-rule.mjs)
+- [mcp-qa.js](../mcp-qa.js)
+- [pickup-tool-chain.js](../pickup-tool-chain.js)
+- [pickup-read-rule.js](../pickup-read-rule.js)
 
 ## Команды из урока
 
@@ -44,19 +44,19 @@
 Выполнить принятую цепочку
 
 ```text
-node pickup-tool-chain.mjs ready 8
+node pickup-tool-chain.js ready 8
 ```
 
 Передать ошибочное предложение
 
 ```text
-node pickup-tool-chain.mjs pending 8
+node pickup-tool-chain.js pending 8
 ```
 
 Проверить ограничение на весь флоу
 
 ```text
-node pickup-tool-chain.mjs ready 7
+node pickup-tool-chain.js ready 7
 ```
 
 Откройте терминал в папке palmeka-ai-qa. Выполняйте команды сверху вниз.
@@ -64,5 +64,5 @@ node pickup-tool-chain.mjs ready 7
 Запустить MCP-клиент и сервер
 
 ```text
-node mcp-qa.mjs
+node mcp-qa.js
 ```

@@ -26,7 +26,7 @@ Ollama запускает модель у вас на компьютере. Clin
 - Установите расширение и проверьте адрес
 - При желании разделите модели для Plan и Act
 - Проверьте настройки вручную или запросите ревью
-- Откройте ollama-check.mjs
+- Откройте ollama-check.js
 - Подключите Cline
 - Отделите ответ модели от результата теста
 - Разложите проверку по слоям
@@ -35,8 +35,8 @@ Ollama запускает модель у вас на компьютере. Clin
 
 ## Файлы
 
-- [ollama-check.mjs](../ollama-check.mjs)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
+- [ollama-check.js](../ollama-check.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
 
 ## Команды из урока
 
@@ -85,13 +85,13 @@ ollama show qwen2.5-coder:7b
 Найти учебную модель
 
 ```text
-node ollama-check.mjs
+node ollama-check.js
 ```
 
 Проверить обработку отсутствующей модели
 
 ```text
-node ollama-check.mjs model-not-installed
+node ollama-check.js model-not-installed
 ```
 
 В macOS используйте curl, в PowerShell curl.exe.
@@ -111,5 +111,5 @@ curl.exe -fsS http://127.0.0.1:11434/api/tags
 Проверить нужный тег Node.js-скриптом
 
 ```text
-node ollama-check.mjs llama3.2
+node ollama-check.js llama3.2
 ```

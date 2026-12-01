@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Представьте, что нужно передать работающий стенд другому ученику. pickup-scaffold.mjs переносит выбранные файлы в отдельную папку pickup-blueprint. Проверим состав копии, затем установим зависимости по lock-файлу и запустим ее тесты.
+Представьте, что нужно передать работающий стенд другому ученику. pickup-scaffold.js переносит выбранные файлы в отдельную папку pickup-blueprint. Проверим состав копии, затем установим зависимости по lock-файлу и запустим ее тесты.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-scaffold)
 
@@ -22,7 +22,7 @@
 - Минимальный каркас строится из рабочего примера
 - Проверьте состав шаблона
 - Контроль каждого шага
-- Откройте pickup-scaffold.mjs
+- Откройте pickup-scaffold.js
 - Запустите копию
 - Проверка повторного запуска
 - Начните с минимального каркаса
@@ -31,10 +31,10 @@
 
 ## Файлы
 
-- [pickup-scaffold.mjs](../pickup-scaffold.mjs)
+- [pickup-scaffold.js](../pickup-scaffold.js)
 - [package.json](../package.json)
 - [package-lock.json](../package-lock.json)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
 
 ## Команды из урока
 
@@ -43,7 +43,7 @@
 Создать каркас
 
 ```text
-node pickup-scaffold.mjs
+node pickup-scaffold.js
 ```
 
 Открыть копию
@@ -79,7 +79,7 @@ npx.cmd playwright install chromium
 Проверить перенос
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Из корня palmeka-ai-qa.
@@ -87,7 +87,7 @@ node pickup-ci.mjs
 Попытаться повторить копирование
 
 ```text
-node pickup-scaffold.mjs
+node pickup-scaffold.js
 ```
 
 В терминале, открытом в pickup-blueprint.
@@ -101,11 +101,11 @@ npm ci
 Убедиться, что раннер видит две проверки
 
 ```text
-npx playwright test tests/pickup-order.spec.js --list
+npx playwright test tests/pickup-order/pickup-order.spec.js --list
 ```
 
 Запустить сквозной набор
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```

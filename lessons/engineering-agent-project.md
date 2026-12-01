@@ -24,7 +24,7 @@
 - Разбейте работу на фазы
 - Запишите запрос с критериями
 - Откройте готовый pickup-plan.json
-- Откройте pickup-plan-check.mjs
+- Откройте pickup-plan-check.js
 - Создайте расхождение и восстановите план
 - Один сеанс для исследования
 - План должен пережить перезапуск
@@ -36,9 +36,10 @@
 ## Файлы
 
 - [pickup-plan.json](../pickup-plan.json)
-- [pickup-plan-check.mjs](../pickup-plan-check.mjs)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-plan-check.js](../pickup-plan-check.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
+- [tests/pickup-order/helpers/functions_pickup_order_ui.js](../tests/pickup-order/helpers/functions_pickup_order_ui.js)
+- [pickup-ci.js](../pickup-ci.js)
 
 ## Команды из урока
 
@@ -47,7 +48,7 @@
 Проверить план
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
 В корне palmeka-ai-qa после предыдущей практики.
@@ -55,13 +56,13 @@ node pickup-plan-check.mjs
 Проверить сохраненный план
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
-Посмотреть текущее изменение спеки
+Посмотреть текущее изменение UI-флоу
 
 ```text
-git diff -- tests/pickup-order.spec.js
+git diff -- tests/pickup-order/helpers/functions_pickup_order_ui.js
 ```
 
 Из корня проекта при свободном порте учебного сервера.
@@ -69,13 +70,13 @@ git diff -- tests/pickup-order.spec.js
 Проверить обычный прогон после правки
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Убедиться, что тест ловит дефект
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Проверить изменения в рабочей папке

@@ -22,18 +22,18 @@
 - Опасно исправлять все сразу
 - Оцените контекст до добавления файлов
 - Сравните один и тот же вопрос
-- Откройте pickup-context-size.mjs
+- Откройте pickup-context-size.js
 - Посмотрите размер и четыре поля диагностики
 - Оформите вопрос для разбора
 - Разделите проблему на четыре входа
-- Откройте pickup-budget-compare.mjs
+- Откройте pickup-budget-compare.js
 - Повторите измерение на одной задаче
 
 ## Файлы
 
-- [pickup-context-size.mjs](../pickup-context-size.mjs)
-- [pickup-budget-compare.mjs](../pickup-budget-compare.mjs)
-- [pickup-provider.mjs](../pickup-provider.mjs)
+- [pickup-context-size.js](../pickup-context-size.js)
+- [pickup-budget-compare.js](../pickup-budget-compare.js)
+- [pickup-provider.js](../pickup-provider.js)
 - [docs/knowledge/pickup-contract.md](../docs/knowledge/pickup-contract.md)
 
 ## Команды из урока
@@ -43,13 +43,13 @@
 Измерить контекст
 
 ```text
-node pickup-context-size.mjs
+node pickup-context-size.js
 ```
 
 Повторить контрольный лимит
 
 ```text
-node pickup-provider.mjs openrouter rate-limit
+node pickup-provider.js openrouter rate-limit
 ```
 
 Из корня клона курса.
@@ -57,5 +57,5 @@ node pickup-provider.mjs openrouter rate-limit
 Сравнить числа на двух цепочках
 
 ```text
-node pickup-budget-compare.mjs
+node pickup-budget-compare.js
 ```

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-// Работаем с тем же артефактом, который выпускает pickup-ci.mjs.
+// Работаем с тем же артефактом, который выпускает pickup-ci.js.
 
 const run = JSON.parse(await readFile("pickup-run.json", "utf8"));
 assert.ok(["startup", "health", "tests"].includes(run.phase), "Неизвестная фаза");

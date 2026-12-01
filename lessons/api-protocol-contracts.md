@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Один и тот же заказ можно проверить через разные протоколы. В graphql-order.mjs запускаем учебный запрос GraphQL и смотрим его данные и ошибки. Потом используем этот пример, чтобы понять, где искать ожидаемый результат в gRPC и SOAP.
+Один и тот же заказ можно проверить через разные протоколы. В graphql-order.js запускаем учебный запрос GraphQL и смотрим его данные и ошибки. Потом используем этот пример, чтобы понять, где искать ожидаемый результат в gRPC и SOAP.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/api-protocol-contracts)
 
@@ -28,7 +28,7 @@
 
 ## Файлы
 
-- [graphql-order.mjs](../graphql-order.mjs)
+- [graphql-order.js](../graphql-order.js)
 
 ## Команды из урока
 
@@ -37,5 +37,5 @@
 Выполнить запрос GraphQL
 
 ```text
-node graphql-order.mjs
+node graphql-order.js
 ```

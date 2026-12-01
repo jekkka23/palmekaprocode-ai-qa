@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 // В измерение входят только выбранные файлы учебного проекта.
 
-const files = ["docs/knowledge/pickup-contract.md", "tests/pickup-order.spec.js", "AGENTS.md"];
+const files = ["docs/knowledge/pickup-contract.md", "tests/pickup-order/pickup-order.spec.js", "AGENTS.md"];
 const contents = await Promise.all(files.map((file) => readFile(file, "utf8")));
 const sample = files.map((file, index) => ({ file, bytes: Buffer.byteLength(contents[index], "utf8") }));
 // Размер в байтах помогает увидеть вклад файла; это не расчет токенов.

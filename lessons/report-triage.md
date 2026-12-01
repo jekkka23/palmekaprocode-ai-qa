@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Когда несколько тестов падают, одинаковый текст ошибки помогает собрать случаи для разбора. triage.mjs группирует учебные записи, а Playwright и Allure показывают детали реального прогона. Сначала посмотрим группы, затем откроем доказательство конкретного падения.
+Когда несколько тестов падают, одинаковый текст ошибки помогает собрать случаи для разбора. triage.js группирует учебные записи, а Playwright и Allure показывают детали реального прогона. Сначала посмотрим группы, затем откроем доказательство конкретного падения.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/report-triage)
 
@@ -27,15 +27,15 @@
 - Проверьте понимание
 - Добавьте связь кейса, требования и прогона
 - Соберите идентификаторы и реальные вложения
-- Откройте playwright.allure.config.cjs
+- Откройте playwright.allure.config.js
 - Свяжите результат с задачей и отчетом
 
 ## Файлы
 
-- [triage.mjs](../triage.mjs)
-- [playwright.allure.config.cjs](../playwright.allure.config.cjs)
+- [triage.js](../triage.js)
+- [playwright.allure.config.js](../playwright.allure.config.js)
 - [playwright.config.js](../playwright.config.js)
-- [tests/pickup-order.spec.js](../tests/pickup-order.spec.js)
+- [tests/pickup-order/pickup-order.spec.js](../tests/pickup-order/pickup-order.spec.js)
 
 ## Команды из урока
 
@@ -64,5 +64,5 @@ node -p "require('node:fs').readdirSync('allure-results').filter(file => file.en
 Запустить пример
 
 ```text
-node triage.mjs
+node triage.js
 ```

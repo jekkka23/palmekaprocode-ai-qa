@@ -16,7 +16,7 @@ if (total > budget) {
 }
 // При отказе ни одна роль не получает запрос.
 
-const result = execFileSync(process.execPath, ["pickup-read-rule.mjs", "PICKUP-02"], { encoding: "utf8" });
+const result = execFileSync(process.execPath, ["pickup-read-rule.js", "PICKUP-02"], { encoding: "utf8" });
 const evidence = JSON.parse(result);
 // Результат чтения передаем как маленький структурированный артефакт.
 

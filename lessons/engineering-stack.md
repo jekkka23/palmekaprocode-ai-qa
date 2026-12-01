@@ -12,7 +12,7 @@
 
 ## Что используем и зачем
 
-В первом тесте карточка целиком создавалась внутри браузера. Теперь pickup-stack-server.mjs отдаст страницу pickup-stack.html, а по запросу кнопки прочитает статус из учебной базы. Запустим готовый стенд и посмотрим, что увидит сотрудник.
+В первом тесте карточка целиком создавалась внутри браузера. Теперь pickup-stack-server.js отдаст страницу pickup-stack.html, а по запросу кнопки прочитает статус из учебной базы. Запустим готовый стенд и посмотрим, что увидит сотрудник.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-stack)
 
@@ -27,7 +27,7 @@
 - Проверьте контракт на нескольких уровнях
 - Как база работает в готовом проекте
 - 1. Откройте pickup-stack.html
-- 2. Откройте pickup-stack-server.mjs
+- 2. Откройте pickup-stack-server.js
 - 3. Запустите сервер и откройте страницу
 - 1. Проверьте ответ API
 - 2. Найдите запрос из интерфейса
@@ -36,14 +36,14 @@
 - Проверьте вывод по фактам
 - Что зафиксировать перед следующим уроком
 - Отделите API, интерфейс и данные
-- Откройте pickup-contract-check.mjs
+- Откройте pickup-contract-check.js
 - Локализуйте расхождение
 
 ## Файлы
 
 - [pickup-stack.html](../pickup-stack.html)
-- [pickup-stack-server.mjs](../pickup-stack-server.mjs)
-- [pickup-contract-check.mjs](../pickup-contract-check.mjs)
+- [pickup-stack-server.js](../pickup-stack-server.js)
+- [pickup-contract-check.js](../pickup-contract-check.js)
 
 ## Команды из урока
 
@@ -108,7 +108,7 @@ npm.cmd ls @electric-sql/pglite
 Запустить сервер
 
 ```text
-node pickup-stack-server.mjs
+node pickup-stack-server.js
 ```
 
 Ожидаем Сервис запущен на http://127.0.0.1:43863.
@@ -144,13 +144,13 @@ curl.exe -i http://127.0.0.1:43863/api/orders/P-999
 Воспроизвести статус pending в API
 
 ```text
-node pickup-stack-server.mjs pending
+node pickup-stack-server.js pending
 ```
 
 Вернуть обычный запуск
 
 ```text
-node pickup-stack-server.mjs
+node pickup-stack-server.js
 ```
 
 Во втором терминале из корня проекта после запуска сервера.
@@ -158,7 +158,7 @@ node pickup-stack-server.mjs
 Проверить два ответа API
 
 ```text
-node pickup-contract-check.mjs
+node pickup-contract-check.js
 ```
 
 В первом терминале. Останавливайте предыдущий сервер через Ctrl+C до нового запуска.
@@ -166,11 +166,11 @@ node pickup-contract-check.mjs
 Запустить контрольный дефект данных
 
 ```text
-node pickup-stack-server.mjs pending
+node pickup-stack-server.js pending
 ```
 
 Вернуть готовый заказ
 
 ```text
-node pickup-stack-server.mjs
+node pickup-stack-server.js
 ```

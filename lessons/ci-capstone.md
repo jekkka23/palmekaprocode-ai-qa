@@ -34,12 +34,13 @@
 
 ## Файлы
 
-- [pickup-gate.test.mjs](../pickup-gate.test.mjs)
+- [unit/pickup-gate.test.js](../unit/pickup-gate.test.js)
 - [examples/ci/pickup-qa.yml](../examples/ci/pickup-qa.yml)
-- [pickup-ci.mjs](../pickup-ci.mjs)
-- [test-design.mjs](../test-design.mjs)
-- [llm-eval.mjs](../llm-eval.mjs)
+- [pickup-ci.js](../pickup-ci.js)
+- [test-design.js](../test-design.js)
+- [llm-eval.js](../llm-eval.js)
 - [examples/ci/README.md](../examples/ci/README.md)
+- [unit/helpers/pickup_status.js](../unit/helpers/pickup_status.js)
 
 ## Команды из урока
 
@@ -48,19 +49,19 @@
 Запустить тесты границы
 
 ```text
-node --test pickup-gate.test.mjs
+node --test unit/pickup-gate.test.js
 ```
 
 Собрать штатный отчет API и UI
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Проверить блокировку по заказу
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Откройте терминал в папке palmeka-ai-qa. Выполняйте команды сверху вниз.
@@ -68,17 +69,17 @@ node pickup-ci.mjs pending
 Проверить штатную границу
 
 ```text
-node --test pickup-gate.test.mjs
+node --test unit/pickup-gate.test.js
 ```
 
 Имитировать ошибку границы в bash или zsh
 
 ```text
-PICKUP_LIMIT=73 node --test pickup-gate.test.mjs
+PICKUP_LIMIT=73 node --test unit/pickup-gate.test.js
 ```
 
 Имитировать ошибку границы в PowerShell
 
 ```text
-$env:PICKUP_LIMIT="73"; node --test pickup-gate.test.mjs; Remove-Item Env:PICKUP_LIMIT
+$env:PICKUP_LIMIT="73"; node --test unit/pickup-gate.test.js; Remove-Item Env:PICKUP_LIMIT
 ```

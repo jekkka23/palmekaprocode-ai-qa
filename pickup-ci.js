@@ -10,8 +10,8 @@ const playwright = require.resolve("@playwright/test/cli");
 // Точку входа раннера берем из установленной зависимости проекта.
 
 const baseURL = "http://127.0.0.1:43863";
-const spec = "tests/pickup-order.spec.js";
-const serverArgs = ["pickup-stack-server.mjs", ...process.argv.slice(2)];
+const spec = "tests/pickup-order/pickup-order.spec.js";
+const serverArgs = ["pickup-stack-server.js", ...process.argv.slice(2)];
 // Переданный аргумент pending используют только для воспроизведения дефекта на локальном стенде.
 
 const server = spawn(process.execPath, serverArgs, { stdio: ["ignore", "pipe", "inherit"] });

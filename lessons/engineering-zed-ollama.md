@@ -37,7 +37,7 @@ Ollama из предыдущего урока останется серверо�
 
 - [examples/zed/ollama.settings.json](../examples/zed/ollama.settings.json)
 - [examples/zed/manual-model.settings.json](../examples/zed/manual-model.settings.json)
-- [ollama-check.mjs](../ollama-check.mjs)
+- [ollama-check.js](../ollama-check.js)
 
 ## Команды из урока
 
@@ -78,7 +78,7 @@ ollama pull qwen2.5-coder:7b
 Проверить модель и порт
 
 ```text
-node ollama-check.mjs
+node ollama-check.js
 ```
 
 Посмотреть возможности модели

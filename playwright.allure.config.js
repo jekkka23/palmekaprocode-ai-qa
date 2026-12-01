@@ -1,7 +1,7 @@
-const base = require("./playwright.config.js");
+import base from "./playwright.config.js";
 // Берем браузер, трассировку и другие настройки из учебного проекта.
 
-module.exports = {
+export default {
   ...base,
   reporter: [
     ["list"],

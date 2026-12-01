@@ -9,7 +9,7 @@ pipeline {
     }
     stage('Pickup QA') {
       steps {
-        sh 'node pickup-ci.mjs'
+        sh 'node pickup-ci.js'
       }
     }
   }

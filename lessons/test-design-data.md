@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Берем правило хранения и три возраста заказа рядом с границей. В test-design.mjs отдельно лежат входы и ожидаемые результаты. Сначала сверим их с правилом, чтобы затем было видно, поймает ли матрица изменение границы.
+Берем правило хранения и три возраста заказа рядом с границей. В test-design.js отдельно лежат входы и ожидаемые результаты. Сначала сверим их с правилом, чтобы затем было видно, поймает ли матрица изменение границы.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/test-design-data)
 
@@ -32,25 +32,25 @@
 
 ## Файлы
 
-- [test-design.mjs](../test-design.mjs)
-- [pickup-scaffold.mjs](../pickup-scaffold.mjs)
+- [test-design.js](../test-design.js)
+- [pickup-scaffold.js](../pickup-scaffold.js)
 
 ## Команды из урока
 
-Из корня pickup-blueprint после копирования test-design.mjs.
+Из корня pickup-blueprint после копирования test-design.js.
 
 Проверить матрицу
 
 ```text
-node test-design.mjs
+node test-design.js
 ```
 
-Из корня папки с test-design.mjs.
+Из корня папки с test-design.js.
 
 Прогнать матрицу тестовых данных
 
 ```text
-node test-design.mjs
+node test-design.js
 ```
 
 Откройте терминал в папке palmeka-ai-qa. Выполняйте команды сверху вниз.
@@ -58,5 +58,5 @@ node test-design.mjs
 Запустить пример
 
 ```text
-node test-design.mjs
+node test-design.js
 ```

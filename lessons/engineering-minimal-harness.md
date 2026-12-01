@@ -27,7 +27,7 @@
 - Откройте карту знаний
 - Откройте скил и проверьте маршрутизацию
 - Сделайте одно чтение повторяемым
-- Откройте pickup-read-rule.mjs
+- Откройте pickup-read-rule.js
 - Запишите контракт вызова в скил
 - Разложите файлы по назначению
 - Сравните два отдельных диалога
@@ -38,8 +38,8 @@
 - [AGENTS.md](../AGENTS.md)
 - [docs/knowledge/pickup-contract.md](../docs/knowledge/pickup-contract.md)
 - [.agents/skills/pickup-review/SKILL.md](../.agents/skills/pickup-review/SKILL.md)
-- [pickup-read-rule.mjs](../pickup-read-rule.mjs)
-- [pickup-plan-check.mjs](../pickup-plan-check.mjs)
+- [pickup-read-rule.js](../pickup-read-rule.js)
+- [pickup-plan-check.js](../pickup-plan-check.js)
 
 ## Команды из урока
 
@@ -48,13 +48,13 @@
 Проверить план
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
 Проверить готовый тестовый набор
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Из корня клона курса.
@@ -62,11 +62,11 @@ node pickup-ci.mjs
 Прочитать известное правило
 
 ```text
-node pickup-read-rule.mjs PICKUP-02
+node pickup-read-rule.js PICKUP-02
 ```
 
 Проверить ответ на неизвестный ID
 
 ```text
-node pickup-read-rule.mjs PICKUP-99
+node pickup-read-rule.js PICKUP-99
 ```

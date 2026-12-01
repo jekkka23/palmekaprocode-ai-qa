@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Одно сообщение о заказе может прийти повторно или позже более свежего. В apply-events.mjs события заданы как учебные данные. Сначала проверим в JavaScript, какой статус и версия останутся, потом определим, что сверять в PostgreSQL на стенде.
+Одно сообщение о заказе может прийти повторно или позже более свежего. В apply-events.js события заданы как учебные данные. Сначала проверим в JavaScript, какой статус и версия останутся, потом определим, что сверять в PostgreSQL на стенде.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/kafka-postgres)
 
@@ -28,7 +28,7 @@
 
 ## Файлы
 
-- [apply-events.mjs](../apply-events.mjs)
+- [apply-events.js](../apply-events.js)
 
 ## Команды из урока
 
@@ -37,5 +37,5 @@
 Запустить пример
 
 ```text
-node apply-events.mjs
+node apply-events.js
 ```

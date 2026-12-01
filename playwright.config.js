@@ -1,7 +1,7 @@
-const { defineConfig } = require("@playwright/test");
+import { defineConfig } from "@playwright/test";
 // Берем настройки из Playwright Test, установленного по package-lock.json.
 
-module.exports = defineConfig({
+export default defineConfig({
   testDir: "./tests",
   // Раннер ищет браузерные спеки внутри tests.
   reporter: [["line"], ["html", { open: "never" }]],

@@ -1,6 +1,6 @@
 {
   "requirement": "PICKUP-02",
   "expected": "ready",
-  "files": ["tests/pickup-order.spec.js"],
-  "checks": ["node pickup-ci.mjs", "node pickup-ci.mjs pending"]
+  "files": ["tests/pickup-order/helpers/functions_pickup_order_ui.js"],
+  "checks": ["node pickup-ci.js", "node pickup-ci.js pending"]
 }

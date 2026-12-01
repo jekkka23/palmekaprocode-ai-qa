@@ -1,7 +1,7 @@
 import { access } from "node:fs/promises";
 // Проверим наличие файлов, подготовленных на вводном занятии.
 
-const files = ["package.json", ".gitignore", "playwright.config.js", "tests/setup-smoke.spec.js", "engineering-first-run.test.mjs"];
+const files = ["package.json", ".gitignore", "playwright.config.js", "tests/setup-smoke/setup-smoke.spec.js", "unit/engineering-first-run.test.js"];
 const checks = await Promise.all(files.map(async (file) => {
   try {
     await access(file);

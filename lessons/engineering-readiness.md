@@ -11,7 +11,7 @@
 
 ## Что используем и зачем
 
-Открываем ту же папку, которую клонировали на первом уроке. Скрипт readiness.mjs проверит версию Node.js и покажет, какого учебного файла не хватает. Сначала сверим путь в терминале, чтобы проверять именно копию курса.
+Открываем ту же папку, которую клонировали на первом уроке. Скрипт readiness.js проверит версию Node.js и покажет, какого учебного файла не хватает. Сначала сверим путь в терминале, чтобы проверять именно копию курса.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-readiness)
 
@@ -22,7 +22,7 @@
 - Как проходить курс
 - Проверяем результат установки
 - Проверяем рабочую папку
-- Откройте readiness.mjs
+- Откройте readiness.js
 - Проверьте себя
 - Контрольный пример с пропуском
 - Проверьте среду заново
@@ -31,9 +31,9 @@
 
 ## Файлы
 
-- [readiness.mjs](../readiness.mjs)
+- [readiness.js](../readiness.js)
 - [playwright.config.js](../playwright.config.js)
-- [tests/setup-smoke.spec.js](../tests/setup-smoke.spec.js)
+- [tests/setup-smoke/setup-smoke.spec.js](../tests/setup-smoke/setup-smoke.spec.js)
 
 ## Команды из урока
 
@@ -56,13 +56,13 @@ node --version
 Проверить готовность
 
 ```text
-node readiness.mjs
+node readiness.js
 ```
 
 Повторить первый Node.js-тест
 
 ```text
-node --test engineering-first-run.test.mjs
+node --test unit/engineering-first-run.test.js
 ```
 
 Из корня клона курса.
@@ -82,7 +82,7 @@ node --version
 Проверить установленные файлы
 
 ```text
-node readiness.mjs
+node readiness.js
 ```
 
 Проверить установленный раннер

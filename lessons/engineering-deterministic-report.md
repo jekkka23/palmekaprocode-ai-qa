@@ -22,7 +22,7 @@
 - Когда нужен обычный код
 - Где модель еще пригодится
 - Как сравнить два подхода
-- Откройте pickup-crystallize.mjs
+- Откройте pickup-crystallize.js
 - Подайте штатный и красный вход
 - Проверьте неизвестный формат
 - Сначала зафиксируйте входы
@@ -31,8 +31,8 @@
 
 ## Файлы
 
-- [pickup-crystallize.mjs](../pickup-crystallize.mjs)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-crystallize.js](../pickup-crystallize.js)
+- [pickup-ci.js](../pickup-ci.js)
 
 ## Команды из урока
 
@@ -41,25 +41,25 @@
 Штатный прогон
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Получить итог
 
 ```text
-node pickup-crystallize.mjs
+node pickup-crystallize.js
 ```
 
 Контрольное падение
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Получить итог падения
 
 ```text
-node pickup-crystallize.mjs
+node pickup-crystallize.js
 ```
 
 Из корня проекта с актуальным pickup-run.json.
@@ -67,11 +67,11 @@ node pickup-crystallize.mjs
 Получить классификацию
 
 ```text
-node pickup-crystallize.mjs
+node pickup-crystallize.js
 ```
 
 Следом получить ее на том же входе
 
 ```text
-node pickup-crystallize.mjs
+node pickup-crystallize.js
 ```

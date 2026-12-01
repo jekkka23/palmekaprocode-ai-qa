@@ -22,7 +22,7 @@
 - Проверяйте тип падения до правки
 - Ограничьте область предлагаемой правки
 - Повторный запуск подтверждает гипотезу
-- Откройте pickup-healer-review.mjs
+- Откройте pickup-healer-review.js
 - Разберите успешный и красный прогоны
 - Сформулируйте решение инженерным языком
 - Соберите пакет входных фактов
@@ -31,8 +31,8 @@
 
 ## Файлы
 
-- [pickup-healer-review.mjs](../pickup-healer-review.mjs)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-healer-review.js](../pickup-healer-review.js)
+- [pickup-ci.js](../pickup-ci.js)
 
 ## Команды из урока
 
@@ -41,23 +41,23 @@
 Запустить штатный набор
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Разобрать последний результат
 
 ```text
-node pickup-healer-review.mjs
+node pickup-healer-review.js
 ```
 
 Воспроизвести дефект продукта
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```
 
 Разобрать контрольное падение
 
 ```text
-node pickup-healer-review.mjs
+node pickup-healer-review.js
 ```

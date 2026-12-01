@@ -31,8 +31,8 @@
 
 ## Файлы
 
-- [pickup-scaffold.mjs](../pickup-scaffold.mjs)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-scaffold.js](../pickup-scaffold.js)
+- [pickup-ci.js](../pickup-ci.js)
 - [docs/knowledge/pickup-contract.md](../docs/knowledge/pickup-contract.md)
 
 ## Команды из урока
@@ -42,17 +42,17 @@
 Проверить план копии
 
 ```text
-node pickup-plan-check.mjs
+node pickup-plan-check.js
 ```
 
 Выполнить штатный набор
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
 
 Запустить контрольный дефект
 
 ```text
-node pickup-ci.mjs pending
+node pickup-ci.js pending
 ```

@@ -12,7 +12,7 @@
 
 ## Что используем и зачем
 
-CI запускает проверки на отдельной машине после события в репозитории. В examples/ci уже есть конфиги для трех платформ, и все вызывают pickup-ci.mjs. Сначала сверим, что работает локально, затем выберем конфиг для доступной платформы.
+CI запускает проверки на отдельной машине после события в репозитории. В examples/ci уже есть конфиги для трех платформ, и все вызывают pickup-ci.js. Сначала сверим, что работает локально, затем выберем конфиг для доступной платформы.
 
 [Открыть урок в PalmekaProCode](https://palmekaprocode.ru/courses/ai-qa/lessons/engineering-ci-platforms)
 
@@ -35,7 +35,7 @@ CI запускает проверки на отдельной машине по
 - [examples/ci/pickup-ci.yml](../examples/ci/pickup-ci.yml)
 - [examples/ci/gitlab-ci.yml](../examples/ci/gitlab-ci.yml)
 - [examples/ci/Jenkinsfile](../examples/ci/Jenkinsfile)
-- [pickup-ci.mjs](../pickup-ci.mjs)
+- [pickup-ci.js](../pickup-ci.js)
 - [examples/ci/README.md](../examples/ci/README.md)
 
 ## Команды из урока
@@ -45,5 +45,5 @@ CI запускает проверки на отдельной машине по
 Единая команда
 
 ```text
-node pickup-ci.mjs
+node pickup-ci.js
 ```
